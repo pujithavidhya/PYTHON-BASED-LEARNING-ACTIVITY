@@ -1,6 +1,6 @@
 PROJECT1 "https://github.com/pujithavidhya/project1.git",
- PROJECT2 "https://github.com/pujithavidhya/project2.git",
-PROJECT3 "https://github.com/pujithavidhya/project3.git",
+PROJECT2 "https://github.com/pujithavidhya/project2.git",
+ PROJECT3 "https://github.com/pujithavidhya/project3.git",
 PROJECT4 "https://github.com/pujithavidhya/project4.git",
 PROJECT5 "https://github.com/pujithavidhya/project5.git",
 PROJECT6 "https://github.com/pujithavidhya/project6.git",
