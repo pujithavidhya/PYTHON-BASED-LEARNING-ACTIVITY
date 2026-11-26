@@ -1,1 +1,10 @@
-# PYTHON-BASED-LEARNING-ACTIVITY
+1.https://github.com/pujithavidhya/project1.git
+2.https://github.com/pujithavidhya/project2.git
+3.https://github.com/pujithavidhya/project3.git
+4.https://github.com/pujithavidhya/project4.git
+5.https://github.com/pujithavidhya/project5.git
+6.https://github.com/pujithavidhya/project6.git
+7.https://github.com/pujithavidhya/project7.git
+8.https://github.com/pujithavidhya/project8.git
+9.https://github.com/pujithavidhya/project9.git
+10.https://github.com/pujithavidhya/project10.git
